@@ -5,11 +5,11 @@ storytold/figcraft v0.18.1
 storytold/filmcraft v0.20.1
 storytold/gridcraft v0.19.1
 storytold/lightcraft v0.21.1
-storytold/pdfcraft v0.21.1
+storytold/pdfcraft v0.22.0
 storytold/photocraft v0.23.1
 storytold/soundcraft v0.20.1
 storytold/texturecraft v0.6.1
 storytold/vectorcraft v0.24.1
 storytold/wordcraft v0.18.1
-excalidraw/excalidraw 82190fb28f58
-TiddlyWiki/TiddlyWiki5 4215a9154d2b
+excalidraw/excalidraw 9c2e462ec23e
+TiddlyWiki/TiddlyWiki5 7c20eaee3741
